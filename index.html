@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alex Rivera — Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Noise Overlay -->
+  <div class="noise"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AR</div>
+    <div class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"   class="mobile-link" onclick="closeMobileMenu()">About</a>
+    <a href="#skills"  class="mobile-link" onclick="closeMobileMenu()">Skills</a>
+    <a href="#work"    class="mobile-link" onclick="closeMobileMenu()">Work</a>
+    <a href="#contact" class="mobile-link" onclick="closeMobileMenu()">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        Available for work
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line reveal" data-delay="0.1">CRAFTING</span>
+        <span class="title-line italic reveal" data-delay="0.2">digital</span>
+        <span class="title-line reveal" data-delay="0.3">EXPERIENCES</span>
+      </h1>
+
+      <p class="hero-sub reveal" data-delay="0.4">
+        Full-Stack Web Developer specializing in<br/>
+        immersive interfaces & scalable architectures.
+      </p>
+
+      <div class="hero-actions reveal" data-delay="0.5">
+        <a href="#work" class="btn-primary">
+          <span>View My Work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+
+      <div class="hero-stats reveal" data-delay="0.6">
+        <div class="hero-stat">
+          <span class="stat-num" data-count="47">0</span>
+          <span class="stat-label">Projects Done</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-count="5">0</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-count="32">0</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" data-delay="0.3">
+      <div class="photo-frame">
+        <div class="photo-inner">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="Alex Rivera" class="hero-photo"/>
+        </div>
+        <div class="photo-ring ring1"></div>
+        <div class="photo-ring ring2"></div>
+        <div class="photo-tag tag1">
+          <span>⚡</span> React Expert
+        </div>
+        <div class="photo-tag tag2">
+          <span>🚀</span> Node.js
+        </div>
+        <div class="photo-tag tag3">
+          <span>✦</span> UI/UX
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>React</span><span class="dot">✦</span>
+      <span>Next.js</span><span class="dot">✦</span>
+      <span>TypeScript</span><span class="dot">✦</span>
+      <span>Node.js</span><span class="dot">✦</span>
+      <span>PostgreSQL</span><span class="dot">✦</span>
+      <span>Tailwind CSS</span><span class="dot">✦</span>
+      <span>GraphQL</span><span class="dot">✦</span>
+      <span>Docker</span><span class="dot">✦</span>
+      <span>AWS</span><span class="dot">✦</span>
+      <span>Figma</span><span class="dot">✦</span>
+      <!-- Duplicate for seamless loop -->
+      <span>React</span><span class="dot">✦</span>
+      <span>Next.js</span><span class="dot">✦</span>
+      <span>TypeScript</span><span class="dot">✦</span>
+      <span>Node.js</span><span class="dot">✦</span>
+      <span>PostgreSQL</span><span class="dot">✦</span>
+      <span>Tailwind CSS</span><span class="dot">✦</span>
+      <span>GraphQL</span><span class="dot">✦</span>
+      <span>Docker</span><span class="dot">✦</span>
+      <span>AWS</span><span class="dot">✦</span>
+      <span>Figma</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label reveal">
+        <span>01</span> About Me
+      </div>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title reveal">
+            I build things<br/>
+            <em>people love</em><br/>
+            to use.
+          </h2>
+          <p class="about-text reveal">
+            Hi, I'm <strong>Alex Rivera</strong> — a full-stack developer based in San Francisco. I turn complex problems into elegant, fast, and accessible digital products.
+          </p>
+          <p class="about-text reveal">
+            With 5+ years of experience, I've worked with startups, agencies, and Fortune 500 companies. I believe the best code is invisible — users should feel the product, not see the seams.
+          </p>
+          <div class="about-links reveal">
+            <a href="#" class="about-link">↗ Download CV</a>
+            <a href="#" class="about-link">↗ GitHub</a>
+            <a href="#" class="about-link">↗ LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="about-card reveal">
+            <div class="card-icon">🎓</div>
+            <div class="card-info">
+              <div class="card-title">Education</div>
+              <div class="card-sub">B.S. Computer Science<br/>Stanford University, 2019</div>
+            </div>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-icon">💼</div>
+            <div class="card-info">
+              <div class="card-title">Current Role</div>
+              <div class="card-sub">Senior Frontend Engineer<br/>@ Vercel (Remote)</div>
+            </div>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-icon">🌍</div>
+            <div class="card-info">
+              <div class="card-title">Location</div>
+              <div class="card-sub">San Francisco, CA<br/>Open to remote worldwide</div>
+            </div>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-icon">⚡</div>
+            <div class="card-info">
+              <div class="card-title">Availability</div>
+              <div class="card-sub">Freelance / Contract<br/>Starting June 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-label reveal"><span>02</span> Skills</div>
+      <h2 class="section-title reveal">My Tech Stack</h2>
+
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">Frontend</div>
+          <div class="skill-items">
+            <div class="skill-item" data-level="95">
+              <div class="skill-top"><span>React / Next.js</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item" data-level="90">
+              <div class="skill-top"><span>TypeScript</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item" data-level="88">
+              <div class="skill-top"><span>CSS / Tailwind</span><span class="skill-pct">88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item" data-level="80">
+              <div class="skill-top"><span>Three.js / WebGL</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">Backend</div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-top"><span>Node.js / Express</span><span class="skill-pct">92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top"><span>PostgreSQL / MongoDB</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top"><span>GraphQL</span><span class="skill-pct">82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top"><span>REST API Design</span><span class="skill-pct">93%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category reveal">
+          <div class="skill-cat-title">DevOps & Tools</div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-top"><span>Docker / Kubernetes</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top"><span>AWS / Vercel</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top"><span>Git / CI/CD</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-top"><span>Figma / Design</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Tags -->
+      <div class="tech-cloud reveal">
+        <span class="tech-tag">React</span><span class="tech-tag">Next.js</span>
+        <span class="tech-tag">TypeScript</span><span class="tech-tag">Node.js</span>
+        <span class="tech-tag">PostgreSQL</span><span class="tech-tag">MongoDB</span>
+        <span class="tech-tag">GraphQL</span><span class="tech-tag">Docker</span>
+        <span class="tech-tag">AWS</span><span class="tech-tag">Redis</span>
+        <span class="tech-tag">Prisma</span><span class="tech-tag">Tailwind</span>
+        <span class="tech-tag">Three.js</span><span class="tech-tag">Framer Motion</span>
+        <span class="tech-tag">Figma</span><span class="tech-tag">Git</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section class="section work-section" id="work">
+    <div class="container">
+      <div class="section-label reveal"><span>03</span> Selected Work</div>
+      <h2 class="section-title reveal">Projects that<br/><em>speak for themselves.</em></h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card big reveal" data-cursor="View">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="NexaDash"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link">↗ Live Demo</a>
+              <a href="#" class="project-link">⌥ GitHub</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>PostgreSQL</span>
+            </div>
+            <h3 class="project-title">NexaDash</h3>
+            <p class="project-desc">Real-time analytics dashboard with live data streaming, custom chart library, and role-based access control for 10k+ users.</p>
+          </div>
+          <div class="project-num">01</div>
+        </div>
+
+        <div class="project-card reveal" data-cursor="View">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&q=80" alt="ShopFlow"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link">↗ Live</a>
+              <a href="#" class="project-link">⌥ Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Next.js</span><span>Stripe</span><span>MongoDB</span></div>
+            <h3 class="project-title">ShopFlow</h3>
+            <p class="project-desc">Headless e-commerce platform with 3D product viewer and AR try-on feature.</p>
+          </div>
+          <div class="project-num">02</div>
+        </div>
+
+        <div class="project-card reveal" data-cursor="View">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&q=80" alt="AuroraAI"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link">↗ Live</a>
+              <a href="#" class="project-link">⌥ Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>React</span><span>OpenAI</span><span>Supabase</span></div>
+            <h3 class="project-title">AuroraAI</h3>
+            <p class="project-desc">AI-powered content generation SaaS with subscription billing and team collaboration.</p>
+          </div>
+          <div class="project-num">03</div>
+        </div>
+
+        <div class="project-card reveal" data-cursor="View">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80" alt="ZenTask"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link">↗ Live</a>
+              <a href="#" class="project-link">⌥ Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>Vue.js</span><span>GraphQL</span><span>Redis</span></div>
+            <h3 class="project-title">ZenTask</h3>
+            <p class="project-desc">Real-time collaborative project management tool with Kanban, Gantt, and AI task suggestions.</p>
+          </div>
+          <div class="project-num">04</div>
+        </div>
+
+        <div class="project-card reveal" data-cursor="View">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1639762681057-408e52192e55?w=600&q=80" alt="CryptoTrack"/>
+            <div class="project-overlay">
+              <a href="#" class="project-link">↗ Live</a>
+              <a href="#" class="project-link">⌥ Code</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags"><span>React</span><span>WebSocket</span><span>D3.js</span></div>
+            <h3 class="project-title">CryptoTrack</h3>
+            <p class="project-desc">Live crypto portfolio tracker with WebSocket price feeds and interactive candlestick charts.</p>
+          </div>
+          <div class="project-num">05</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-label reveal"><span>04</span> Testimonials</div>
+      <h2 class="section-title reveal">What clients say</h2>
+
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">Alex delivered our platform 2 weeks ahead of schedule. The code quality was exceptional — clean, documented, and blazing fast. He truly understands both design and engineering.</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b332c133?w=60&q=80" alt="Sarah Chen" class="testi-avatar"/>
+            <div>
+              <div class="testi-name">Sarah Chen</div>
+              <div class="testi-role">CTO @ NexaCorp</div>
+            </div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">Working with Alex was a game-changer. He transformed our clunky legacy app into a modern, responsive product. Our user engagement went up 340% in the first month.</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=60&q=80" alt="Marcus Webb" class="testi-avatar"/>
+            <div>
+              <div class="testi-name">Marcus Webb</div>
+              <div class="testi-role">Founder @ ShopFlow</div>
+            </div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">Rare to find a developer who thinks in systems AND pixels. Alex built our entire design system from scratch. It's now used by 12 engineers across 3 products.</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&q=80" alt="Priya Nair" class="testi-avatar"/>
+            <div>
+              <div class="testi-name">Priya Nair</div>
+              <div class="testi-role">Product Lead @ Vercel</div>
+            </div>
+            <div class="testi-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-label reveal"><span>05</span> Contact</div>
+
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <h2 class="contact-title reveal">Let's build<br/><em>something</em><br/>amazing.</h2>
+          <p class="contact-sub reveal">Have a project in mind? I'd love to hear about it. Send me a message and let's create something great together.</p>
+
+          <div class="contact-info reveal">
+            <div class="contact-item">
+              <span class="ci-icon">✉</span>
+              <span>alex.rivera@dev.io</span>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">📍</span>
+              <span>San Francisco, CA</span>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon">🕐</span>
+              <span>Mon–Fri, 9am–6pm PST</span>
+            </div>
+          </div>
+
+          <div class="socials reveal">
+            <a href="#" class="social-btn">GitHub</a>
+            <a href="#" class="social-btn">LinkedIn</a>
+            <a href="#" class="social-btn">Twitter</a>
+            <a href="#" class="social-btn">Dribbble</a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required/>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="What's this about?"/>
+          </div>
+          <div class="form-group">
+            <label>Budget</label>
+            <select>
+              <option value="">Select budget range</option>
+              <option>Under $5k</option>
+              <option>$5k – $15k</option>
+              <option>$15k – $50k</option>
+              <option>$50k+</option>
+              <option>Let's discuss</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M10 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            ✦ Message sent! I'll get back to you within 24 hours.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">AR</div>
+      <div class="footer-text">© 2025 Alex Rivera. Built with passion & coffee.</div>
+      <div class="footer-back">
+        <a href="#hero" class="back-top">↑ Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
